@@ -1,0 +1,35 @@
+Exercise 5: Pointer Arithmetic Challenges - Test Cases
+=======================================================
+
+Expected Output:
+
+Array: 10 20 30 40 50
+
+=== Challenge 1: Pointer Distance ===
+Distance between arr[1] and arr[4]: 3 elements
+
+=== Challenge 2: Find Middle ===
+Middle element: 30
+
+=== Challenge 3: Swap Without Temp ===
+Before: x=100, y=200
+After: x=200, y=100
+
+=== Challenge 4: Bounds Check ===
+arr[2] within bounds? Yes
+arr[10] within bounds? No
+
+=== Challenge 5: Memory Layout ===
+Index 0: Address 0x7fff... Value: 10
+Index 1: Address 0x7fff... Value: 20
+Index 2: Address 0x7fff... Value: 30
+Index 3: Address 0x7fff... Value: 40
+Index 4: Address 0x7fff... Value: 50
+Address increment: 4 bytes (sizeof(int))
+
+VERIFICATION:
+✓ Pointer distance calculated correctly
+✓ Middle element found
+✓ XOR swap works
+✓ Bounds checking accurate
+✓ Memory layout shows correct addresses

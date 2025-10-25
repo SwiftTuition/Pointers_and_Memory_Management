@@ -1,0 +1,35 @@
+Exercise 4: Student Record System - Test Cases
+===============================================
+
+TEST: Add 3 students, search, calculate average
+
+Input sequence:
+1 (Add)
+Alice Smith
+101
+85.5
+1 (Add)
+Bob Johnson
+102
+92.0
+1 (Add)
+Carol Williams
+103
+78.5
+4 (Print all)
+2 (Search)
+102
+3 (Average)
+5 (Exit)
+
+Expected:
+- Database grows automatically
+- Search finds Bob Johnson
+- Average = (85.5 + 92.0 + 78.5) / 3 = 85.33
+- All memory freed at exit
+
+VERIFICATION:
+✓ Dynamic reallocation works
+✓ Search returns correct student
+✓ Average calculated correctly
+✓ No memory leaks

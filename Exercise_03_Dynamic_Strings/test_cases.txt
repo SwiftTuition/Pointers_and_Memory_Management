@@ -1,0 +1,43 @@
+Exercise 3: Dynamic String Array - Test Cases
+==============================================
+
+TEST CASE 1: Basic Sorting
+--------------------------
+Input:
+3
+Zebra
+Apple
+Mango
+
+Expected Output:
+How many strings?
+Original strings:
+1. Zebra
+2. Apple
+3. Mango
+
+Sorted strings:
+1. Apple
+2. Mango
+3. Zebra
+
+TEST CASE 2: Already Sorted
+---------------------------
+Input:
+4
+Alpha
+Bravo
+Charlie
+Delta
+
+Expected Output:
+Sorted strings:
+1. Alpha
+2. Bravo
+3. Charlie
+4. Delta
+
+VERIFICATION:
+✓ All memory freed (no leaks with valgrind)
+✓ Strings sorted alphabetically
+✓ Handles duplicates correctly

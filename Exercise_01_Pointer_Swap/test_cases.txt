@@ -1,0 +1,119 @@
+Exercise 1: Pointer Basics and Swap Function - Test Cases
+===========================================================
+
+TEST CASE 1: Basic Positive Integers
+------------------------------------
+Input:
+42 17
+3.14 2.71
+A Z
+
+Expected Output:
+=== Integer Swap ===
+Enter two integers (separated by space): Before swap: a = 42, b = 17
+After swap:  a = 17, b = 42
+
+=== Float Swap ===
+Enter two floats (separated by space): Before swap: x = 3.14, y = 2.71
+After swap:  x = 2.71, y = 3.14
+
+=== Character Swap ===
+Enter two characters (separated by space): Before swap: c1 = 'A', c2 = 'Z'
+After swap:  c1 = 'Z', c2 = 'A'
+
+
+TEST CASE 2: Negative and Positive Integers
+-------------------------------------------
+Input:
+-15 25
+-1.5 3.7
+M N
+
+Expected Output:
+=== Integer Swap ===
+Enter two integers (separated by space): Before swap: a = -15, b = 25
+After swap:  a = 25, b = -15
+
+=== Float Swap ===
+Enter two floats (separated by space): Before swap: x = -1.50, y = 3.70
+After swap:  x = 3.70, y = -1.50
+
+=== Character Swap ===
+Enter two characters (separated by space): Before swap: c1 = 'M', c2 = 'N'
+After swap:  c1 = 'N', c2 = 'M'
+
+
+TEST CASE 3: Same Values
+------------------------
+Input:
+7 7
+5.0 5.0
+X X
+
+Expected Output:
+=== Integer Swap ===
+Enter two integers (separated by space): Before swap: a = 7, b = 7
+After swap:  a = 7, b = 7
+
+=== Float Swap ===
+Enter two floats (separated by space): Before swap: x = 5.00, y = 5.00
+After swap:  x = 5.00, y = 5.00
+
+=== Character Swap ===
+Enter two characters (separated by space): Before swap: c1 = 'X', c2 = 'X'
+After swap:  c1 = 'X', c2 = 'X'
+
+
+TEST CASE 4: Zero Values
+-----------------------
+Input:
+0 100
+0.0 9.99
+a z
+
+Expected Output:
+=== Integer Swap ===
+Enter two integers (separated by space): Before swap: a = 0, b = 100
+After swap:  a = 100, b = 0
+
+=== Float Swap ===
+Enter two floats (separated by space): Before swap: x = 0.00, y = 9.99
+After swap:  x = 9.99, y = 0.00
+
+=== Character Swap ===
+Enter two characters (separated by space): Before swap: c1 = 'a', c2 = 'z'
+After swap:  c1 = 'z', c2 = 'a'
+
+
+TEST CASE 5: Large Numbers
+--------------------------
+Input:
+999999 -999999
+123.456 789.012
+1 9
+
+Expected Output:
+=== Integer Swap ===
+Enter two integers (separated by space): Before swap: a = 999999, b = -999999
+After swap:  a = -999999, b = 999999
+
+=== Float Swap ===
+Enter two floats (separated by space): Before swap: x = 123.46, y = 789.01
+After swap:  x = 789.01, y = 123.46
+
+=== Character Swap ===
+Enter two characters (separated by space): Before swap: c1 = '1', c2 = '9'
+After swap:  c1 = '9', c2 = '1'
+
+
+VERIFICATION CHECKLIST:
+----------------------
+✓ Values are actually swapped (not just printed in different order)
+✓ All three swap functions work correctly
+✓ Different data types are handled properly
+✓ Negative values work correctly
+✓ Zero values work correctly
+✓ Same values work correctly (swap still occurs, result is same)
+✓ No compilation warnings
+✓ Proper use of pointers (call-by-reference)
+✓ Original variables in main are modified
